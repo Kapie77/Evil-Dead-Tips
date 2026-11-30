@@ -30,6 +30,8 @@ const translations = {
     exclusive: "Exclusivo",
     voice_lines: "Fala dos Personagens",
     unreleased: "Não-lançado",
+    nodescription: "Sem Descrição.",
+    crates: "Caixas",
 
     /* Personagens */
     lash: "Ash (Líder)",
@@ -117,9 +119,6 @@ const translations = {
       minigun: "Minigun",
       harpoon: "Lançador de Arpão",
       flamethrower: "Lança-chamas",
-      nodescription: "Sem descrição.",
-      crates: "Caixas",
-
 
       /* Melee Desc */
       machetedesc: "Esta lâmina bem equilibrada oferece velocidade, dano e capacidade de desmembramento superiores. Cortante. Uma mão.",
@@ -1295,6 +1294,13 @@ if (typeof demonstipsTranslations !== "undefined") {
     Object.assign(translations.pt, demonstipsTranslations.pt);
     Object.assign(translations.en, demonstipsTranslations.en);
     Object.assign(translations.es, demonstipsTranslations.es);
+}
+
+// Traduções dos dark ones spawns //
+if (typeof darkonesTranslations !== "undefined") {
+    Object.assign(translations.pt, darkonesTranslations.pt);
+    Object.assign(translations.en, darkonesTranslations.en);
+    Object.assign(translations.es, darkonesTranslations.es);
 }
 // --------------------------------------------------------- //
 

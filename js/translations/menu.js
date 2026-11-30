@@ -12,6 +12,7 @@ const menuTranslations = {
     menuCharacters: "Personagens",
     menuWeapons: "Armas",
     menuBuild: "Build",
+    menuDarkOnesSpawns: "Localização dos Sombrios",
     menuGlitches: "Glitches",
     menuHunterSpots: "Spots para Caçadores",
     menuCrates: "Caixas",
@@ -45,6 +46,7 @@ const menuTranslations = {
     menuCharacters: "Characters",
     menuBuild: "Build",
     menuWeapons: "Weapons",
+    menuDarkOnesSpawns: "Dark Ones Spawns",
     menuGlitches: "Glitches",
     menuHunterSpots: "Hunter Spots",
     menuCrates: "Crates",
@@ -75,6 +77,7 @@ const menuTranslations = {
     menuGuides: "Guías",
     menuWeapons: "Armas",
     menuCrates: "Cofres",
+    menuDarkOnesSpawns: "Dark Ones Spawns",
     menuGlitches: "Glitches",
     menuHunterSpots: "Spots para Cazadores",
 
