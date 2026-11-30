@@ -8,6 +8,7 @@ const darkonesTranslations = {
       castle_kandar: "Gold Tooth's Homestead, Vengeance Village, Windmill, Pox Pond, Ye Olde S-Market, Castle Kandar Keep, Castle Walls, Smithy, Acton Village, Arthurian Outpost, Fort Gort, Gold Tooth Canyon, Vasquez Cemetery, Palace Ruins.",
 
       /* comuns */
+      dark_ones_spawns_title: "Localização dos Sombrios",
       dark_ones_spawns: "LOCALIZAÇÃO DOS SOMBRIOS",
       dark_ones_description: "Todos os locais possíveis de aparecimento dos Sombrios nos mapas.",
       spawn_locations: "LOCAIS DE APARECIMENTO",
@@ -57,6 +58,7 @@ const darkonesTranslations = {
       castle_kandar: "Gold Tooth's Homestead, Vengeance Village, Windmill, Pox Pond, Ye Olde S-Market, Castle Kandar Keep, Castle Walls, Smithy, Acton Village, Arthurian Outpost, Fort Gort, Gold Tooth Canyon, Vasquez Cemetery, Palace Ruins.",
 
       /* comuns */
+      dark_ones_spawns_title: "Dark Ones Spawn Locations",
       dark_ones_spawns: "DARK ONES SPAWNS",
       dark_ones_description: "All possible Dark Ones spawn locations across the maps.",
       spawn_locations: "SPAWN LOCATIONS",
